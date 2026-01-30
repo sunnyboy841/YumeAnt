@@ -1,0 +1,33 @@
+<view class="home">
+  <view class="recommendation">
+    <text>智能推荐</text>
+    <text>基于AI大模型和校园数据，为您精准推荐美食</text>
+    <button bindtap="handleStartRecommend">开始推荐</button>
+  </view>
+  <view class="hidden-food-list">
+    <text>校园隐藏美食榜单</text>
+    <text>发现校园里不为人知的美食宝藏</text>
+    <button bindtap="handleViewList">查看榜单</button>
+  </view>
+  <view class="task">
+    <text>探店打卡任务</text>
+    <text>完成探店任务，赢取校园美食奖励</text>
+    <button bindtap="handleStartTask">开始任务</button>
+  </view>
+  <!-- AI问答小组件 -->
+  <block wx:if="{{showAIWidget}}">
+    <view class="ai-widget">
+      <view class="ai-title">AI智能问答</view>
+      <view class="ai-content">
+        <text>你好！我是AI美食助手，有什么可以帮助你的吗？</text>
+        <text>你可以问我关于校园美食的问题，比如：</text>
+        <text>- 推荐附近好吃的餐厅</text>
+        <text>- 今天的特色菜品</text>
+        <text>- 学生评价最好的小吃</text>
+      </view>
+      <input placeholder="输入您的问题..." />
+      <button>发送</button>
+      <button bindtap="handleCloseAIWidget">关闭</button>
+    </view>
+  </block>
+</view>

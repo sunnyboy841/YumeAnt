@@ -1,0 +1,10 @@
+<view class="chat">
+  <view class="chat-header">
+    <text>聊天</text>
+  </view>
+  <view class="chat-content">
+    <text>个人聊天与群聊功能</text>
+    <text>支持文字、图片、语音消息</text>
+    <button bindtap="handleCreateGroupChat">创建群聊</button>
+  </view>
+</view>

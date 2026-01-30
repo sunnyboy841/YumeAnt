@@ -1,0 +1,11 @@
+<view class="profile">
+  <view class="profile-header">
+    <text>我的</text>
+  </view>
+  <view class="profile-content">
+    <text>个人资料</text>
+    <text>设置</text>
+    <text>收藏</text>
+    <text>历史记录</text>
+  </view>
+</view>
