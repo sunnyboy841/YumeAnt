@@ -2,7 +2,6 @@
   "pages": [
     "pages/home/home",
     "pages/chat/chat",
-    "pages/ufPlanet/ufPlanet",
     "pages/profile/profile"
   ],
   "tabBar": {
@@ -18,12 +17,6 @@
         "text": "聊天",
         "iconPath": "images/chat.png",
         "selectedIconPath": "images/chat.png"
-      },
-      {
-        "pagePath": "pages/ufPlanet/ufPlanet",
-        "text": "UF星球",
-        "iconPath": "images/ufPlanet.png",
-        "selectedIconPath": "images/ufPlanet.png"
       },
       {
         "pagePath": "pages/profile/profile",
